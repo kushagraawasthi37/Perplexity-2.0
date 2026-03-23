@@ -1,0 +1,32 @@
+{
+  "name": "perplexity",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000P\u0000e\u0000r\u0000p\u0000l\u0000e\u0000x\u0000i\u0000t\u0000y\u0000-\u00002\u0000.\u00000\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kushagraawasthi37/Perplexity-2.0.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/kushagraawasthi37/Perplexity-2.0/issues"
+  },
+  "homepage": "https://github.com/kushagraawasthi37/Perplexity-2.0#readme",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.3.1",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {}
+}
